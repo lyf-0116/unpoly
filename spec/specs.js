@@ -59,5 +59,6 @@ require('./unpoly/util/fifo_cache_spec.js')
 require('./unpoly/util/url_pattern_spec.js')
 require('./unpoly/util_spec.js')
 require('./unpoly/viewport_spec.js')
+require('./unpoly/zz_race_spec.js')
 
 require('./specs.sass')
